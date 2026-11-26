@@ -1,6 +1,12 @@
 Naruto Browser Mmorpg
 ===================
 
+UPDATED AND COMPLETE VERSION (2026) HERE IN THIS REPOSITORY:
+https://github.com/Oyatsumi/NarutoBrowserMMORPGRework
+
+==================
+
+
 A fully functional open source naruto PHP/Javascript/CSS/HTML/SQL based online browser MMO RPG.
 
 Updated in 2018, fixed some bugs that made it fully functional (at least for the basic functions)!
